@@ -1,5 +1,8 @@
 <template>
   <div>
-    <NuxtPage/>
+    <AppNavbar />
+    <main class="container">
+      <NuxtPage />
+    </main>
   </div>
 </template>
